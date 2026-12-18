@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797605946965,
+      "tag": "0000_create_catalogue_projects_enquiries_and_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797606027745,
+      "tag": "0001_seed_verified_product_catalogue",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797606627631,
+      "tag": "0002_invite_initial_company_administrator",
+      "breakpoints": true
+    }
+  ]
+}

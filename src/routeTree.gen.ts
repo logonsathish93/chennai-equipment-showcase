@@ -10,33 +10,336 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as AgitatorsRouteImport } from './routes/agitators'
+import { Route as ChemicalDosingSystemsRouteImport } from './routes/chemical-dosing-systems'
+import { Route as ClientsRouteImport } from './routes/clients'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ContactUsRouteImport } from './routes/contact-us'
+import { Route as EvaporationSystemsRouteImport } from './routes/evaporation-systems'
+import { Route as FiltersRouteImport } from './routes/filters'
+import { Route as IndustriesRouteImport } from './routes/industries'
+import { Route as ManufacturingRouteImport } from './routes/manufacturing'
+import { Route as OurProductsRouteImport } from './routes/our-products'
+import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as RoSystemsRouteImport } from './routes/ro-systems'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as StorageTanksRouteImport } from './routes/storage-tanks'
+import { Route as WeManufactureRouteImport } from './routes/we-manufacture'
+import { Route as AdminIndexRouteImport } from './routes/admin/index'
+import { Route as AdminLoginRouteImport } from './routes/admin/login'
+import { Route as ProductsIndexRouteImport } from './routes/products/index'
+import { Route as ProductsSlugRouteImport } from './routes/products/$slug'
+import { Route as SitemapDotxmlIndexRouteImport } from './routes/sitemap[.]xml/index'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutUsRoute = AboutUsRouteImport.update({
+  id: '/about-us',
+  path: '/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgitatorsRoute = AgitatorsRouteImport.update({
+  id: '/agitators',
+  path: '/agitators',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChemicalDosingSystemsRoute = ChemicalDosingSystemsRouteImport.update({
+  id: '/chemical-dosing-systems',
+  path: '/chemical-dosing-systems',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClientsRoute = ClientsRouteImport.update({
+  id: '/clients',
+  path: '/clients',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactUsRoute = ContactUsRouteImport.update({
+  id: '/contact-us',
+  path: '/contact-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EvaporationSystemsRoute = EvaporationSystemsRouteImport.update({
+  id: '/evaporation-systems',
+  path: '/evaporation-systems',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FiltersRoute = FiltersRouteImport.update({
+  id: '/filters',
+  path: '/filters',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesRoute = IndustriesRouteImport.update({
+  id: '/industries',
+  path: '/industries',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ManufacturingRoute = ManufacturingRouteImport.update({
+  id: '/manufacturing',
+  path: '/manufacturing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurProductsRoute = OurProductsRouteImport.update({
+  id: '/our-products',
+  path: '/our-products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoSystemsRoute = RoSystemsRouteImport.update({
+  id: '/ro-systems',
+  path: '/ro-systems',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StorageTanksRoute = StorageTanksRouteImport.update({
+  id: '/storage-tanks',
+  path: '/storage-tanks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WeManufactureRoute = WeManufactureRouteImport.update({
+  id: '/we-manufacture',
+  path: '/we-manufacture',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminLoginRoute = AdminLoginRouteImport.update({
+  id: '/admin/login',
+  path: '/admin/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsIndexRoute = ProductsIndexRouteImport.update({
+  id: '/products/',
+  path: '/products/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsSlugRoute = ProductsSlugRouteImport.update({
+  id: '/products/$slug',
+  path: '/products/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlIndexRoute = SitemapDotxmlIndexRouteImport.update({
+  id: '/sitemap.xml/',
+  path: '/sitemap.xml/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/about-us': typeof AboutUsRoute
+  '/agitators': typeof AgitatorsRoute
+  '/chemical-dosing-systems': typeof ChemicalDosingSystemsRoute
+  '/clients': typeof ClientsRoute
+  '/contact': typeof ContactRoute
+  '/contact-us': typeof ContactUsRoute
+  '/evaporation-systems': typeof EvaporationSystemsRoute
+  '/filters': typeof FiltersRoute
+  '/industries': typeof IndustriesRoute
+  '/manufacturing': typeof ManufacturingRoute
+  '/our-products': typeof OurProductsRoute
+  '/projects': typeof ProjectsRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/ro-systems': typeof RoSystemsRoute
+  '/services': typeof ServicesRoute
+  '/storage-tanks': typeof StorageTanksRoute
+  '/we-manufacture': typeof WeManufactureRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/products/$slug': typeof ProductsSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/products/': typeof ProductsIndexRoute
+  '/sitemap.xml/': typeof SitemapDotxmlIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/about-us': typeof AboutUsRoute
+  '/agitators': typeof AgitatorsRoute
+  '/chemical-dosing-systems': typeof ChemicalDosingSystemsRoute
+  '/clients': typeof ClientsRoute
+  '/contact': typeof ContactRoute
+  '/contact-us': typeof ContactUsRoute
+  '/evaporation-systems': typeof EvaporationSystemsRoute
+  '/filters': typeof FiltersRoute
+  '/industries': typeof IndustriesRoute
+  '/manufacturing': typeof ManufacturingRoute
+  '/our-products': typeof OurProductsRoute
+  '/projects': typeof ProjectsRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/ro-systems': typeof RoSystemsRoute
+  '/services': typeof ServicesRoute
+  '/storage-tanks': typeof StorageTanksRoute
+  '/we-manufacture': typeof WeManufactureRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/products/$slug': typeof ProductsSlugRoute
+  '/admin': typeof AdminIndexRoute
+  '/products': typeof ProductsIndexRoute
+  '/sitemap.xml': typeof SitemapDotxmlIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/about-us': typeof AboutUsRoute
+  '/agitators': typeof AgitatorsRoute
+  '/chemical-dosing-systems': typeof ChemicalDosingSystemsRoute
+  '/clients': typeof ClientsRoute
+  '/contact': typeof ContactRoute
+  '/contact-us': typeof ContactUsRoute
+  '/evaporation-systems': typeof EvaporationSystemsRoute
+  '/filters': typeof FiltersRoute
+  '/industries': typeof IndustriesRoute
+  '/manufacturing': typeof ManufacturingRoute
+  '/our-products': typeof OurProductsRoute
+  '/projects': typeof ProjectsRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/ro-systems': typeof RoSystemsRoute
+  '/services': typeof ServicesRoute
+  '/storage-tanks': typeof StorageTanksRoute
+  '/we-manufacture': typeof WeManufactureRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/products/$slug': typeof ProductsSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/products/': typeof ProductsIndexRoute
+  '/sitemap.xml/': typeof SitemapDotxmlIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/about-us'
+    | '/agitators'
+    | '/chemical-dosing-systems'
+    | '/clients'
+    | '/contact'
+    | '/contact-us'
+    | '/evaporation-systems'
+    | '/filters'
+    | '/industries'
+    | '/manufacturing'
+    | '/our-products'
+    | '/projects'
+    | '/reset-password'
+    | '/ro-systems'
+    | '/services'
+    | '/storage-tanks'
+    | '/we-manufacture'
+    | '/admin/login'
+    | '/products/$slug'
+    | '/admin/'
+    | '/products/'
+    | '/sitemap.xml/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/about-us'
+    | '/agitators'
+    | '/chemical-dosing-systems'
+    | '/clients'
+    | '/contact'
+    | '/contact-us'
+    | '/evaporation-systems'
+    | '/filters'
+    | '/industries'
+    | '/manufacturing'
+    | '/our-products'
+    | '/projects'
+    | '/reset-password'
+    | '/ro-systems'
+    | '/services'
+    | '/storage-tanks'
+    | '/we-manufacture'
+    | '/admin/login'
+    | '/products/$slug'
+    | '/admin'
+    | '/products'
+    | '/sitemap.xml'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/about-us'
+    | '/agitators'
+    | '/chemical-dosing-systems'
+    | '/clients'
+    | '/contact'
+    | '/contact-us'
+    | '/evaporation-systems'
+    | '/filters'
+    | '/industries'
+    | '/manufacturing'
+    | '/our-products'
+    | '/projects'
+    | '/reset-password'
+    | '/ro-systems'
+    | '/services'
+    | '/storage-tanks'
+    | '/we-manufacture'
+    | '/admin/login'
+    | '/products/$slug'
+    | '/admin/'
+    | '/products/'
+    | '/sitemap.xml/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AboutUsRoute: typeof AboutUsRoute
+  AgitatorsRoute: typeof AgitatorsRoute
+  ChemicalDosingSystemsRoute: typeof ChemicalDosingSystemsRoute
+  ClientsRoute: typeof ClientsRoute
+  ContactRoute: typeof ContactRoute
+  ContactUsRoute: typeof ContactUsRoute
+  EvaporationSystemsRoute: typeof EvaporationSystemsRoute
+  FiltersRoute: typeof FiltersRoute
+  IndustriesRoute: typeof IndustriesRoute
+  ManufacturingRoute: typeof ManufacturingRoute
+  OurProductsRoute: typeof OurProductsRoute
+  ProjectsRoute: typeof ProjectsRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
+  RoSystemsRoute: typeof RoSystemsRoute
+  ServicesRoute: typeof ServicesRoute
+  StorageTanksRoute: typeof StorageTanksRoute
+  WeManufactureRoute: typeof WeManufactureRoute
+  AdminLoginRoute: typeof AdminLoginRoute
+  ProductsSlugRoute: typeof ProductsSlugRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  ProductsIndexRoute: typeof ProductsIndexRoute
+  SitemapDotxmlIndexRoute: typeof SitemapDotxmlIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +351,195 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about-us': {
+      id: '/about-us'
+      path: '/about-us'
+      fullPath: '/about-us'
+      preLoaderRoute: typeof AboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agitators': {
+      id: '/agitators'
+      path: '/agitators'
+      fullPath: '/agitators'
+      preLoaderRoute: typeof AgitatorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/chemical-dosing-systems': {
+      id: '/chemical-dosing-systems'
+      path: '/chemical-dosing-systems'
+      fullPath: '/chemical-dosing-systems'
+      preLoaderRoute: typeof ChemicalDosingSystemsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clients': {
+      id: '/clients'
+      path: '/clients'
+      fullPath: '/clients'
+      preLoaderRoute: typeof ClientsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact-us': {
+      id: '/contact-us'
+      path: '/contact-us'
+      fullPath: '/contact-us'
+      preLoaderRoute: typeof ContactUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/evaporation-systems': {
+      id: '/evaporation-systems'
+      path: '/evaporation-systems'
+      fullPath: '/evaporation-systems'
+      preLoaderRoute: typeof EvaporationSystemsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/filters': {
+      id: '/filters'
+      path: '/filters'
+      fullPath: '/filters'
+      preLoaderRoute: typeof FiltersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries': {
+      id: '/industries'
+      path: '/industries'
+      fullPath: '/industries'
+      preLoaderRoute: typeof IndustriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing': {
+      id: '/manufacturing'
+      path: '/manufacturing'
+      fullPath: '/manufacturing'
+      preLoaderRoute: typeof ManufacturingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-products': {
+      id: '/our-products'
+      path: '/our-products'
+      fullPath: '/our-products'
+      preLoaderRoute: typeof OurProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ro-systems': {
+      id: '/ro-systems'
+      path: '/ro-systems'
+      fullPath: '/ro-systems'
+      preLoaderRoute: typeof RoSystemsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/storage-tanks': {
+      id: '/storage-tanks'
+      path: '/storage-tanks'
+      fullPath: '/storage-tanks'
+      preLoaderRoute: typeof StorageTanksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/we-manufacture': {
+      id: '/we-manufacture'
+      path: '/we-manufacture'
+      fullPath: '/we-manufacture'
+      preLoaderRoute: typeof WeManufactureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/login': {
+      id: '/admin/login'
+      path: '/admin/login'
+      fullPath: '/admin/login'
+      preLoaderRoute: typeof AdminLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products/': {
+      id: '/products/'
+      path: '/products'
+      fullPath: '/products/'
+      preLoaderRoute: typeof ProductsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products/$slug': {
+      id: '/products/$slug'
+      path: '/products/$slug'
+      fullPath: '/products/$slug'
+      preLoaderRoute: typeof ProductsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml/': {
+      id: '/sitemap.xml/'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml/'
+      preLoaderRoute: typeof SitemapDotxmlIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AboutUsRoute: AboutUsRoute,
+  AgitatorsRoute: AgitatorsRoute,
+  ChemicalDosingSystemsRoute: ChemicalDosingSystemsRoute,
+  ClientsRoute: ClientsRoute,
+  ContactRoute: ContactRoute,
+  ContactUsRoute: ContactUsRoute,
+  EvaporationSystemsRoute: EvaporationSystemsRoute,
+  FiltersRoute: FiltersRoute,
+  IndustriesRoute: IndustriesRoute,
+  ManufacturingRoute: ManufacturingRoute,
+  OurProductsRoute: OurProductsRoute,
+  ProjectsRoute: ProjectsRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
+  RoSystemsRoute: RoSystemsRoute,
+  ServicesRoute: ServicesRoute,
+  StorageTanksRoute: StorageTanksRoute,
+  WeManufactureRoute: WeManufactureRoute,
+  AdminLoginRoute: AdminLoginRoute,
+  ProductsSlugRoute: ProductsSlugRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  ProductsIndexRoute: ProductsIndexRoute,
+  SitemapDotxmlIndexRoute: SitemapDotxmlIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

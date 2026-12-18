@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Public catalogue reads use public server functions and published-row RLS; admin writes use authenticated server functions with role checks. Why: public content stays fast while private enquiries and edits remain protected.
+- Admin-uploaded images stay in private Cloud storage and are issued as short-lived signed URLs; fixed site imagery uses Lovable Assets pointers. Why: routine uploads work within the workspace's public-bucket restriction.
+- Product technical specifications are separate rows edited in the admin workspace. Why: verified product-specific values can change without touching page code.

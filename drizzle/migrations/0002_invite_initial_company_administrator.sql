@@ -1,0 +1,1 @@
+INSERT INTO public.admin_invitations (email) VALUES ('sales@chennaiequipments.in') ON CONFLICT (email) DO NOTHING;
